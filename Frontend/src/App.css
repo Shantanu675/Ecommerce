@@ -1,0 +1,109 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 2rem 0 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+
+
+
+
+
+/* ===== LIGHT & DARK THEMES ===== */
+
+body.light-theme {
+  background-color: #ffffff;
+  color: #181515;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-theme {
+  background-color: #3a3c39;
+  color: #ffffff;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* ===== NAVBAR STYLES ===== */
+body.light-theme .navbar {
+  background-color: #c0bbde !important;
+}
+
+body.dark-theme .navbar {
+  background-color: #7c06eb !important;
+}
+
+
+/* ===== TEXT & ICON COLORS ===== */
+body.dark-theme .nav-link,
+body.dark-theme .navbar-brand,
+body.dark-theme .bi {
+  color: #ffffff !important;
+}
+
+body.light-theme .nav-link,
+body.light-theme .navbar-brand,
+body.light-theme .bi {
+  color: #000000 !important;
+}
+
+/* ===== SEARCH RESULT LIST DARK MODE ===== */
+body.dark-theme .list-group-item {
+  background-color: #2a2a2a;
+  color: #050505;
+  border-color: #ffffff;
+}
+
+body.dark-theme .list-group {
+  background-color: #e80808bd;
+  border-color: #444;
+}
+
+
+body.light-theme .footer {
+  background-color: #f0f0f0;
+  color: #000;
+}
+
+body.dark-theme .footer {
+  background-color: #1a1a1a;
+  color: #000;
+}
+
